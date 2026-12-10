@@ -7,3 +7,12 @@ Custom Marlin version, customized for Ender 3 Pro with dual Z-axis
 ## Building Marlin 2.0
 
 To build marlin you'll need arduino IDE or PlatformIO [Arduino IDE 1.8.8 or newer](https://www.arduino.cc/en/main/software) or [PlatformIO](http://docs.platformio.org/en/latest/ide.html#platformio-ide)
+
+Bed leveling screws:
+
+- Front Left: 3.25 turns
+- Front Right: 0.75 turns
+- Back Left: 2.5 turns
+- Back Right: 3 turns
+
+Z Probe Offset: -00.530
