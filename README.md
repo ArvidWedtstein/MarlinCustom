@@ -16,3 +16,4 @@ Bed leveling screws:
 - Back Right: 3 turns
 
 Z Probe Offset: -00.530
+Z Probe Offset 2: -02.350
