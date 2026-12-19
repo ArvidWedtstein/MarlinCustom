@@ -15,8 +15,18 @@ Bed leveling screws:
 - Back Left: 2.5 turns
 - Back Right: 3 turns
 
+## Z Probe Offsets
+
 Z Probe Offset: -00.530
 Z Probe Offset 2: -02.250
+
+Z Probe Offset after x-gantry calibration: -00.650
+Z Probe Offset 2 after x-gantry calibration: -02.235
+
+## Acceleration and Jerk Settings
+
+Max Speed Z: 5 mm/s <!-- Original: 5 -->
+Max Acceleration Z: 50 mm/s² <!-- Original: 100 -->
 
 E-Steps: 138.8 mm
 
