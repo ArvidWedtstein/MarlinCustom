@@ -19,6 +19,7 @@ Bed leveling screws:
 
 Z Probe Offset: -00.530
 Z Probe Offset 2: -02.250
+Z Probe Offset 3: -02.100
 
 Z Probe Offset after x-gantry calibration: -00.650
 Z Probe Offset 2 after x-gantry calibration: -02.215
