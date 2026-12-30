@@ -24,6 +24,10 @@ Z Probe Offset 3: -02.135
 Z Probe Offset after x-gantry calibration: -00.650
 Z Probe Offset 2 after x-gantry calibration: -02.215
 
+## Z Probe Offsets
+
+30.12.26: -01.925
+
 ## Acceleration and Jerk Settings
 
 Max Speed Z: 10 mm/s
