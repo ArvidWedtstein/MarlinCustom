@@ -20,6 +20,12 @@ To build marlin you'll need arduino IDE or PlatformIO [Arduino IDE 1.8.8 or newe
 5. Save settings to EEPROM `Configuration` -> `Store Settings`
 6. Run auto bed leveling (G29). Store settings after completion.
 
+## X-Gantry Calibration (only needed if you have dual Z-axis and no sync belt or separate driver for each Z-axis)
+
+1. Move print head to center of bed.
+2. Grab a ruler or caliper and measure the distance from top of the x-gantry to the top of the printer frame or the bottom frame. DO NOT USE BED AS REFERENCE, as the bed may not be level.
+3. Rerun auto bed leveling (G29).
+
 Bed leveling screws:
 
 - Front Left: 3.25 turns
