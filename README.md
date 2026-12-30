@@ -8,6 +8,18 @@ Custom Marlin version, customized for Ender 3 Pro with dual Z-axis
 
 To build marlin you'll need arduino IDE or PlatformIO [Arduino IDE 1.8.8 or newer](https://www.arduino.cc/en/main/software) or [PlatformIO](http://docs.platformio.org/en/latest/ide.html#platformio-ide)
 
+# Printer Calibration Procedures
+
+## Bed leveling to X-Gantry Calibration (dual Z screw)
+
+1. Clean nozzle
+2. Reset Z-offset to 0.00 `Configuration` -> `Probe Z-offset`
+3. Level bed corners (run level bed corners from LCD menu, or manually using move menu).
+   If manually, use a piece of paper to check the distance between the nozzle and the bed. The paper should be able to move with slight resistance.
+4. Move nozzle to center of bed (Auto Home) and check distance with paper.
+5. Save settings to EEPROM `Configuration` -> `Store Settings`
+6. Run auto bed leveling (G29). Store settings after completion.
+
 Bed leveling screws:
 
 - Front Left: 3.25 turns
