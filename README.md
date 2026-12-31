@@ -8,6 +8,18 @@ Custom Marlin version, customized for Ender 3 Pro with dual Z-axis
 
 To build marlin you'll need arduino IDE or PlatformIO [Arduino IDE 1.8.8 or newer](https://www.arduino.cc/en/main/software) or [PlatformIO](http://docs.platformio.org/en/latest/ide.html#platformio-ide)
 
+### Building with PlatformIO
+
+1. Open the `platformio.ini` file and select the correct board for your printer.
+2. Use Auto Build Marlin
+3. Click the checkmark (✓) icon on the bottom blue status bar (or press Ctrl+Alt+B) to build the firmware. Wait for the terminal to finish with [SUCCESS] in green.
+4. Locate the compiled file inside your Marlin project folder at:
+   .pio\build\STM32F103RC_btt\firmware.bin
+5. Format a microSD card (8 GB or 16 GB works best) as FAT32, and copy firmware.bin onto the root of the card (keep the exact filename firmware.bin).
+6. Power off the Ender 3 Pro, insert the microSD card into the SKR Mini E3 V2 mainboard slot (not the LCD slot), and power on the printer.
+7. The screen will stay blank for 10–15 seconds while flashing, then boot into Marlin.
+8. Put the microSD card back in your PC—if firmware.bin was renamed to FIRMWARE.CUR, the flash succeeded.
+
 # Printer Calibration Procedures
 
 ## Bed leveling to X-Gantry Calibration (dual Z screw)
@@ -45,6 +57,8 @@ Z Probe Offset 2 after x-gantry calibration: -02.215
 ## Z Probe Offsets
 
 30.12.26: -01.925
+
+31.12.26: Full metal hotend, -02.550
 
 ## Acceleration and Jerk Settings
 
