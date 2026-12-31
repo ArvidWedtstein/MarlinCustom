@@ -58,7 +58,7 @@ Z Probe Offset 2 after x-gantry calibration: -02.215
 
 30.12.26: -01.925
 
-31.12.26: Full metal hotend, -02.550
+31.12.26: Full metal hotend, -02.565
 
 ## Acceleration and Jerk Settings
 
